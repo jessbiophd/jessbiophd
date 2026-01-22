@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+### Cytometry in R - starter questions
+
+Location: Salisbury, UK
+My favourite fluorophore: BV711
+Previous coding experince: VERY limited
+What I hope to get from this course: Inspiration for my PhD data anlysis workflow
+
 <!--
 **jessbiophd/jessbiophd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
